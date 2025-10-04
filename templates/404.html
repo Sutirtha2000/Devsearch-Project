@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="content-box">
+    <p class="message">Sorry!!! This Page does not exist.</p>
+    <a href="{% url 'users:profiles' %}" class="message__author">Back to Home</a>
+</div>
+{% endblock %}
